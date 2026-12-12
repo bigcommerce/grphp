@@ -50,11 +50,11 @@ workflows:
             php-version: <<matrix.php-version>>
           matrix:
             parameters:
-              php-version: [ "8.2", "8.3", "8.4" ]
+              php-version: [ "8.2", "8.3", "8.4", "8.5" ]
       - codesniffer:
           matrix:
             parameters:
-              php-version: [ "8.2", "8.3", "8.4" ]
+              php-version: [ "8.2", "8.3", "8.4", "8.5" ]
       - cs-fixer:
           matrix:
             parameters:
